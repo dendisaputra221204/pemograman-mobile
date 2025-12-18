@@ -1,0 +1,36 @@
+name: student_notes_app
+description: Aplikasi catatan sederhana mahasiswa dengan fitur CRUD.
+publish_to: 'none' # Mencegah publikasi ke pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Dependency untuk menyimpan data secara lokal di perangkat (disarankan untuk membuat catatan persisten)
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# Bagian konfigurasi untuk aset (gambar, font, dll.)
+flutter:
+  uses-material-design: true
+
+  # Untuk menambahkan aset gambar:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+
+  # Untuk menambahkan font kustom:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic

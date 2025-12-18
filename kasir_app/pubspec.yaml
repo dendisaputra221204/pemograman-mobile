@@ -1,0 +1,35 @@
+name: pos_flutter_app
+description: Aplikasi Kasir (Point of Sale) dibangun dengan Flutter.
+publish_to: 'none' # Mencegah publikasi ke pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Sesuaikan dengan versi SDK Flutter Anda
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # === CORE UI & UTILITY ===
+  cupertino_icons: ^1.0.6
+  
+  # === MANAJEMEN STATUS ===
+  # Digunakan di semua halaman untuk mengelola data produk.
+  provider: ^6.1.1 
+  
+  # === FORMATTING & LOKALISASI ===
+  # intl: Wajib untuk kelas NumberFormat yang digunakan di product_form_page.dart dan product_list_page.dart.
+  intl: ^0.19.0 
+  # currency_text_input_formatter: Untuk input harga/uang yang otomatis diformat di product_form_page.dart.
+  currency_text_input_formatter: ^2.1.10 
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+  
+# Bagian aset (gambar, font, dll.)
+flutter:
+  uses-material-design: true
